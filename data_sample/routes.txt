@@ -1,0 +1,5 @@
+route_id,route_short_name,route_long_name,route_type
+SUB1,1,7 Av Local (corridor),1
+BUSL,M-Local,7 Av Local Bus (corridor),3
+XBUS,M-Cross,42 St Crosstown (decoy),3
+SUB2,Q,Other Line (decoy),1
